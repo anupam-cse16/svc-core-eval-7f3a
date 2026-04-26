@@ -1,0 +1,38 @@
+[
+  {
+    "id": "doc-001",
+    "title": "Q4 Sales Enablement Playbook",
+    "content": "This playbook helps sales teams prepare for Q4 customer conversations, competitive positioning, and renewal planning.",
+    "tags": ["sales", "enablement", "playbook"]
+  },
+  {
+    "id": "doc-002",
+    "title": "Product Launch Checklist",
+    "content": "A checklist for launching a new product, including messaging, training, asset readiness, and stakeholder alignment.",
+    "tags": ["product", "launch", "checklist"]
+  },
+  {
+    "id": "doc-003",
+    "title": "Competitive Battlecard for Confluent",
+    "content": "This battlecard summarizes positioning against Confluent, including strengths, objections, and suggested customer responses.",
+    "tags": ["competitive", "battlecard", "confluent"]
+  },
+  {
+    "id": "doc-004",
+    "title": "Customer Meeting Preparation Guide",
+    "content": "Guidance for preparing for customer meetings, selecting relevant slides, and tailoring messaging by account segment.",
+    "tags": ["meeting", "customer", "preparation"]
+  },
+  {
+    "id": "doc-005",
+    "title": "Search Relevance Tuning Notes",
+    "content": "Notes about improving search relevance using title boosts, tag weighting, content matching, and user feedback loops.",
+    "tags": ["search", "relevance", "ranking"]
+  },
+  {
+    "id": "doc-006",
+    "title": "Confluent Partner Overview",
+    "content": "Overview of partnership materials, integrations, and enablement assets related to Confluent.",
+    "tags": ["partner", "confluent", "overview"]
+  }
+]
