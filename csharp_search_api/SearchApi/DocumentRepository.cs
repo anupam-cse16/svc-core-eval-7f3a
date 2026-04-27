@@ -2,9 +2,21 @@ using System.Text.Json;
 
 namespace SearchApi;
 
-public static class DocumentRepository
+public class DocumentRepository : IDocumentRepository
 {
-    public static IReadOnlyList<Document> LoadDocuments()
+    private readonly IReadOnlyList<Document> _documents;
+
+    public DocumentRepository()
+    {
+        _documents = LoadDocuments();
+    }
+
+    public IReadOnlyList<Document> GetAllDocuments()
+    {
+        return _documents;
+    }
+
+    private static IReadOnlyList<Document> LoadDocuments()
     {
         var path = Path.Combine(AppContext.BaseDirectory, "data", "documents.json");
 
